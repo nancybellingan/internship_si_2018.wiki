@@ -1,0 +1,1 @@
+zypper in gcc-7 g++-7 make git libexpat
