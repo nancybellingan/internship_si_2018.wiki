@@ -1,5 +1,11 @@
 Welcome to the internship_si_2018 wiki!
 
+[[Install preliminary tool]]
+
+[[Compile Geant4]]
+
+
+
 git status per vedere quali file son stati cambiati o aggiunti / rimossi
 
 git diff per controllare riga per riga quali sono le modifiche
