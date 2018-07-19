@@ -7,5 +7,5 @@ G4USE_STD17 to use g++17 and just to be sure change all 11 or 14 to 17 forced si
 
 
 important before compiling again, clean the cache
-rm CMakeCache
-rm CMakeFile 
+rm CMake* -R
+rm MakeFile 
