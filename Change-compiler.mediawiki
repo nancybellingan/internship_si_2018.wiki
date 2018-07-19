@@ -1,0 +1,18 @@
+<pre>
+rm /usr/bin/gcc
+rm /usr/bin/g++
+rm /usr/bin/c++
+rm /usr/bin/cc
+
+ln -s /usr/bin/gcc-7 /usr/bin/gcc
+ln -s /usr/bin/gcc /usr/bin/cc
+ln -s /usr/bin/g++-7 /usr/bin/g++
+ln -s /usr/bin/g++ /usr/bin/c++
+
+zypper in binutils-gold
+
+and 
+rm /usr/bin/ld
+ln -s /usr/bin/gold /usr/bin/ld
+
+</pre>
