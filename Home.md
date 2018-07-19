@@ -2,6 +2,8 @@ Welcome to the internship_si_2018 wiki!
 
 [[Install preliminary tool]]
 
+[[Change compiler]]
+
 [[Compile Geant4]]
 
 
