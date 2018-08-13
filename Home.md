@@ -8,7 +8,7 @@ Welcome to the internship_si_2018 wiki!
 
 [[Compile Project]]
 
-[{Run Project]]
+[[Run Project]]
 
 git status per vedere quali file son stati cambiati o aggiunti / rimossi
 
