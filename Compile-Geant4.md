@@ -8,7 +8,7 @@ go to the source folder not the build, example geant/geant4/cmake/Modules/ and o
 add replace the line
  set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -DNDEBUG")
 With
- set(CMAKE_CXX_FLAGS_RELEASE_INIT "-03 -g -march=native")
+ set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -g -march=native")
 
 if you know what you are doing change from c++11 to c++17
 config/sys/Linux-g++.gmk 
