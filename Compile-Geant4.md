@@ -4,15 +4,23 @@ cd geant4
 
 
 
-go to the source folder not the build, example geant/geant4/cmake/Modules/ and open Geant4MakeRules_Cxx.make:
-add replace the line
- set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -DNDEBUG")
-With
- set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -g -march=native")
+go to the source folder not the build,
 
-if you know what you are doing change from c++11 to c++17
-config/sys/Linux-g++.gmk 
-G4USE_STD17 to use g++17 and just to be sure change all 11 or 14 to 17 forced since it's a mess
+`vi geant/cmake/Modules/Geant4MakeRules_Cxx.make`
+
+add replace the line
+
+` set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -DNDEBUG")`
+
+With
+
+` set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -g -march=native")`
+
+Additionally the flag DG4USE_STD17 looks like is ignored or overriden somewhere, 
+
+ `vi geant4/config/sys/Linux-g++.gmk `
+
+and replace all 11 or 14 to 17 and gg all
 
 
 
