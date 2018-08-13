@@ -1,1 +1,1 @@
-zypper in gcc-7 g++-7 make git libexpat cmake
+zypper in gcc-7 gcc7-c++ make git libexpat cmake
