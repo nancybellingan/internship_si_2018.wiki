@@ -39,3 +39,6 @@ after that, "make -j 16 VERBOSE=1 "
 il verbose lo mettiamo che non ci spaventa vedere cosa avviene per davvero ...
  and "make install" to install 
 
+Export the enviroment variable of the Dataset ? but how... is simpler to change the C++ to self inject this!
+
+
