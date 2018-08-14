@@ -22,6 +22,5 @@ I have no idea how to set env variable without wrapping the program, so just cop
 
 
 
-ryzen3@linux-bjjv:~/SiDetPhant/build>
-cmake -DCMAKE_PREFIX_PATH=~/geant4.10.4 ../
+ryzen3@linux-bjjv:~/SiDetPhant/build>cmake -DCMAKE_PREFIX_PATH=~/geant4.10.4 ../
 make -j 16
