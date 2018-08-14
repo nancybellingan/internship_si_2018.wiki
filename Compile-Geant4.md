@@ -16,13 +16,6 @@ With
 
 ` set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -g -march=native")`
 
-
-
-But probably also that is useless, because is totally forcede somewhere, so just change the final file and gg all
-
-
-
-
 mkdir build
 
 cd build
