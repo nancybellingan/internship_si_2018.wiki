@@ -4,4 +4,3 @@ zypper in gcc-7 gcc7-c++ make git libexpat-devel cmake libxerces-c-devel
 
 
 
-expat + gcc to make sure they are installed
