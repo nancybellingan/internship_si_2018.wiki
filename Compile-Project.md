@@ -4,4 +4,4 @@ mkdir build
 
 cd build
 
-cmake -DCMAKE_PREFIX_PATH=~/geant4-10.4 ../
+cmake -DCMAKE_PREFIX_PATH= build folder of geant of where you installed 
