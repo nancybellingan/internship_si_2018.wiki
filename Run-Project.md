@@ -66,5 +66,16 @@ r2
 ryzen3@linux-bjjv: ´~/SiDetPhant/build>cmake -DCMAKE_PREFIX_PATH=~/geant4.10.4 ../´
 ´make -j 16´
 
+----------
+s10
+export G4ABLADATA="/home/nancy/geant4/build/data/G4ABLA3.1""
+export G4LEDATA="/home/nancy/geant4/build/data/G4EMLOW7.7"
+export G4ENSDFSTATEDATA="/home/nancy/geant4/build/data/G4ENSDFSTATE2.2"
+export G4NEUTRONHPDATA="/home/nancy/geant4/build/data/G4NDL4.5"
+export G4PIIDATA="/home/nancy/geant4/build/data/G4PII1.3"
+export G4SAIDXSDATA="/home/nancy/geant4/build/data/G4SAIDDATA1.1"
+export G4LEVELGAMMADATA="/home/nancy/geant4/build/data/PhotonEvaporation5.3"
+export G4RADIOACTIVEDATA="/home/nancy/geant4/build/data/RadioactiveDecay5.3"
+export G4REALSURFACEDATA="/home/nancy/geant4/build/data/RealSurface2.1.1"
 
 
