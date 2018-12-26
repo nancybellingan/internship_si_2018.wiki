@@ -22,7 +22,8 @@ mkdir build
 
 cd build
 
-cmake -DCMAKE_INSTALL_PREFIX_PATH=(cartella con include, sqt in my case) -DGEANT4_USE_QT=OFF -DGEANT4_USE_OPENGL_X11=OFF -DGEANT4_USE_RAYTRACER_X11=OFF -DGEANT4_USE_GDML=OFF -DGEANT4_USE_SYSTEM_CLHEP=OFF -DGEANT4_BUILD_TLS_MODEL=initial-exec -DGEANT4_BUILD_MULTITHREADED=ON -DGEANT4_INSTALL_DATA=ON -DGEANT4_BUILD_CXXSTD=17 ../(cartella con cmakefile, geant4 per me)
+cmake -DCMAKE_INSTALL_PREFIX_PATH=(cartella con include, sqt in my case) -DGEANT4_USE_QT=OFF -DGEANT4_USE_OPENGL_X11=OFF -DGEANT4_USE_RAYTRACER_X11=OFF -DGEANT4_USE_GDML=OFF -DGEANT4_USE_SYSTEM_CLHEP=OFF -DGEANT4_BUILD_TLS_MODEL=initial-exec -DGEANT4_BUILD_MULTITHREADED=ON -DGEANT4_INSTALL_DATA=ON 
+-DCMAKE_BUILD_TYPE=RelWithDebInfo -DGEANT4_BUILD_CXXSTD=17 ../(cartella con cmakefile, geant4 per me)
 
 
 
@@ -36,7 +37,3 @@ il verbose lo mettiamo che non ci spaventa vedere cosa avviene per davvero ...
 
 Export the enviroment variable of the Dataset ? but how... is simpler to change the C++ to self inject this!
 
-
-cmake -DCMAKE_INSTALL_PREFIX_PATH=/home/nancy/geant10.4.2/geant4.10.04.p02-install -DGEANT4_USE_QT=OFF -DGEANT4_USE_OPENGL_X11=OFF -DGEANT4_USE_RAYTRACER_X11=OFF -DGEANT4_USE_GDML=OFF 
--DGEANT4_USE_SYSTEM_CLHEP=OFF -DGEANT4_BUILD_TLS_MODEL=initial-exec -DGEANT4_BUILD_MULTITHREADED=ON -DGEANT4_INSTALL_DATA=ON 
--DCMAKE_BUILD_TYPE=RelWithDebInfo -DGEANT4_BUILD_CXXSTD=17 ../geant4.10.04.p02
