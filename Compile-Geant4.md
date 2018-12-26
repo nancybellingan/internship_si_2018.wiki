@@ -16,6 +16,8 @@ With
 
 ` set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -g -march=native")`
 
+YES I know I should find a way to force CMAKE_CXX_FLAGS_RELWITHDEBINFO_INIT, or even add another line, but the whole CMAKE bandwagon is braindead, so I just specify what I want when I need.
+
 mkdir build
 
 cd build
