@@ -10,11 +10,11 @@ go to the source folder not the build,
 
 add replace the line
 
-` set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -DNDEBUG")`
+` set(CMAKE_CXX_FLAGS_RELWITHDEBINFO_INIT "whatever")`
 
 With
 
-` set(CMAKE_CXX_FLAGS_RELEASE_INIT "-O3 -g -march=native")`
+` set(CMAKE_CXX_FLAGS_RELWITHDEBINFO_INIT "-O3 -g -march=native")`
 
 YES I know I should find a way to force CMAKE_CXX_FLAGS_RELWITHDEBINFO_INIT, or even add another line, but the whole CMAKE bandwagon is braindead, so I just specify what I want when I need.
 
