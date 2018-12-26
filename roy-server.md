@@ -7,3 +7,6 @@ scollegarmi: control a, d
 
 
 screen -dRR simulazione per fare la sim
+
+
+source enviroVar (after compile, in build)
