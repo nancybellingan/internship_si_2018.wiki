@@ -12,6 +12,9 @@ screen -dRR simulazione per fare la sim
 source enviroVar (after compile, in build)
 
 
+copy data:
+rsync -rPz /my/local/dir/ workstation:/my/remote/dir
+
 
 to login into r3:
 1) login into s10
