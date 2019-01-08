@@ -20,4 +20,6 @@ rsync -rPz /my/local/dir/ workstation:/my/remote/dir
 to login into r3:
 1) login into s10
 2) ssh ryzen3@localhost -p 2703
-3)
+
+to login into r2:
+2)ssh ryzen2@localhost -p 2702
