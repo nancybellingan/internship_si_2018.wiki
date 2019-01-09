@@ -6,6 +6,7 @@ ssh nancy@s10.chameleon.ad (per accedere il server da remoto)
 scollegarmi: control a, d
 scollegarsi dal server: control d
 
+rsync -r -a -v -e ssh ryzen2@localhost:~/SiDetPhant-build/fast\ pos\ 1 ~/tunnel
 
 screen -dRR simulazione per fare la sim
 
