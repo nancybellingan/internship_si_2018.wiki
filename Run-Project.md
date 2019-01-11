@@ -87,3 +87,37 @@ s10
 `export G4REALSURFACEDATA="/home/nancy/geant4/build/data/RealSurface2.1.1"`
 
 
+
+SERVER
+
+
+`export G4NEUTRONHPDATA="~/geant4/build/data/G4NDL4.5"`
+
+
+`export G4LEDATA="~/geant4/build/data/G4EMLOW7.7"`
+
+
+`export G4LEVELGAMMADATA="~/geant4/build/data/PhotonEvaporation5.3"`
+
+
+`export G4RADIOACTIVEDATA="~/geant4/build/data/RadioactiveDecay5.3"`
+
+
+`export G4NEUTRONXSDATA="~/geant4/build/data/G4PARTICLEXS1.1"`
+
+
+`export G4PIIDATA="~/geant4/build/data/G4PII1.3"`
+
+
+`export G4REALSURFACEDATA="~/geant4/build/data/RealSurface2.1.1"`
+
+
+`export G4SAIDXSDATA="~/geant4/build/data//G4SAIDDATA2.0"`
+
+
+`export G4ABLADATA="~/geant4/build/data/G4ABLA3.1"`
+
+
+`export G4ENSDFSTATEDATA="~/geant4/build/data/G4ENSDFSTATE2.2"`
+
+
